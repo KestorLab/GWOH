@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GlibcWrapper</name>
+    </assembly>
+    <members>
+        <member name="M:GlibcWrapper.GlibcMethods.WriteRaw(System.Int32,System.ReadOnlySpan{System.Byte},System.UIntPtr)">
+            <summary>
+            Низкоуровневый вызов функции GLIBC write 
+            </summary>
+            <param name="fd">Файловый дескриптор, 1 - STDOUT. 2 - STDERR, 2+ - Открытые с помошью Open</param>
+            <param name="buf">Указатель на данные в UTF-8 включительно</param>
+            <param name="len">Длина данных, советую <c>(nuint)(имя массива).Length</c></param>
+            <returns>Количество точно записанных байтов</returns>
+        </member>
+        <member name="F:GlibcWrapper.GlibcMethods.OpenFlags.Create">
+            <summary>
+            Создать файл(требует указания режима)
+            </summary>
+        </member>
+    </members>
+</doc>

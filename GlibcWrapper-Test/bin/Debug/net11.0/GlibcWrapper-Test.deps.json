@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "GlibcWrapper-Test/1.0.0": {
+        "dependencies": {
+          "GlibcWrapper": "1.0.0"
+        },
+        "runtime": {
+          "GlibcWrapper-Test.dll": {}
+        }
+      },
+      "GlibcWrapper/1.0.0": {
+        "runtime": {
+          "GlibcWrapper.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GlibcWrapper-Test/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GlibcWrapper/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

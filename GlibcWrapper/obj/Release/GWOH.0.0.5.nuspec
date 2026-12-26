@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>GWOH</id>
+    <version>0.0.5</version>
+    <authors>Maksim_Nazarov</authors>
+    <license type="expression">GPL-3.0-or-later</license>
+    <licenseUrl>https://licenses.nuget.org/GPL-3.0-or-later</licenseUrl>
+    <description>Wrapper of glibc</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net11.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Release/net11.0/GlibcWrapper.dll" target="lib/net11.0/GlibcWrapper.dll" />
+    <file src="/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Release/net11.0/GlibcWrapper.xml" target="lib/net11.0/GlibcWrapper.xml" />
+  </files>
+</package>

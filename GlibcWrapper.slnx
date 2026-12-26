@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GlibcWrapper-Test/GlibcWrapper-Test.csproj" />
+  <Project Path="GlibcWrapper/GlibcWrapper.csproj" />
+</Solution>

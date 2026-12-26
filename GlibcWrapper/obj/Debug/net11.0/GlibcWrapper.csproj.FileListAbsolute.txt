@@ -1,0 +1,14 @@
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Debug/net11.0/GlibcWrapper.deps.json
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Debug/net11.0/GlibcWrapper.dll
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Debug/net11.0/GlibcWrapper.pdb
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Debug/net11.0/GlibcWrapper.xml
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.GeneratedMSBuildEditorConfig.editorconfig
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.AssemblyInfoInputs.cache
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.AssemblyInfo.cs
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.csproj.CoreCompileInputs.cache
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.dll
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/refint/GlibcWrapper.dll
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.xml
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWrapper.pdb
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/ref/GlibcWrapper.dll
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/obj/Debug/net11.0/GlibcWra.3401660F.Up2Date

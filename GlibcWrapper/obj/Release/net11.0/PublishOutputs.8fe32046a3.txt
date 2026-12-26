@@ -1,0 +1,4 @@
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Release/net11.0/publish/GlibcWrapper.dll
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Release/net11.0/publish/GlibcWrapper.deps.json
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Release/net11.0/publish/GlibcWrapper.pdb
+/home/maksimka/RiderProjects/GlibcWrapper/GlibcWrapper/bin/Release/net11.0/publish/GlibcWrapper.xml
