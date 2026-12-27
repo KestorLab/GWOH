@@ -5,6 +5,14 @@
 ```bash
 dotnet add package GWOH
 ```
+Сборка из исходников:
+```bash
+
+git clone https://github.com/KestorLab/GWOH && cd GWOH/GlibcWrapper && dotnet build -c Release
+
+```
+
+
 > [!WARNING]
 > Библиотека может адекватно и с предсказуемым результатом работать только на архитектуре linux x86-64, из за отличий флагов в функции open
 
